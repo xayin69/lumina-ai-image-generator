@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+
+generated_image.png
+test_output.png
+
+training/outputs/
+training/checkpoints/
+
+.env
+
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+accelerate
+datasets
+diffusers
+multiprocess
+numpy==1.26.4
+pandas==2.2.3
+peft
+pillow
+pyarrow==21.0.0
+streamlit
+streamlit-drawable-canvas
+torch
+torchvision
+tqdm
+transformers
